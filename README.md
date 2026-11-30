@@ -6,4 +6,14 @@ This repository serves as a personal reference, allowing me to revisit concepts,
 
 #### Contents
 
-1. [NumPy](Python/numpy)
+1. [NumPy](numpy)
+
+Purpose
+
+Learn libraries through practical experimentation.
+
+Understand underlying concepts rather than simply memorizing syntax.
+
+Document useful examples and implementations.
+
+Build a personal reference for future projects.
