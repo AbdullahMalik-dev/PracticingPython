@@ -8,12 +8,12 @@ This repository serves as a personal reference, allowing me to revisit concepts,
 
 1. [NumPy](numpy)
 
-Purpose
+## Purpose
 
-Learn libraries through practical experimentation.
+- Learn libraries through practical experimentation.
 
-Understand underlying concepts rather than simply memorizing syntax.
+- Understand underlying concepts rather than simply memorizing syntax.
 
-Document useful examples and implementations.
+- Document useful examples and implementations.
 
-Build a personal reference for future projects.
+- Build a personal reference for future projects.
