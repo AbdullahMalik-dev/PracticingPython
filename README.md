@@ -6,7 +6,7 @@ This repository serves as a personal reference, allowing me to revisit concepts,
 
 #### Contents
 
-1. [NumPy](numpy)
+1. [NumPy](Numpy)
 
 ## Purpose
 
